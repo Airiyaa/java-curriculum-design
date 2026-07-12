@@ -1,0 +1,10 @@
+com\example\statisticsservice\service\impl\StatisticsServiceImpl.class
+com\example\statisticsservice\StatisticsServiceApplication.class
+com\example\statisticsservice\client\GradeClient.class
+com\example\statisticsservice\client\CourseClient.class
+com\example\statisticsservice\vo\CourseHotVO.class
+com\example\statisticsservice\service\StatisticsService.class
+com\example\statisticsservice\vo\CourseAverageGradeVO.class
+com\example\statisticsservice\common\ApiResponse.class
+com\example\statisticsservice\controller\StatisticsController.class
+com\example\statisticsservice\vo\PassRateVO.class
